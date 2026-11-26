@@ -36,7 +36,7 @@ Interval coverage for 2025 (fit 2023-2024): 90% interval 0.90, 98% interval 0.97
 
 ## Findings of the validation
 
-1. **High: dependence on the calibration window.** Windows that include 2019 to 2022 understate spreads by 25% to 29% and battery revenue by 31% to 37%. The window rule (two latest years) was chosen on the test years and has to be re-tested with each new year.
+1. **High: dependence on the calibration window.** The window 2019 to 2023 understates spreads by 25% to 29% and battery revenue by 31% to 37%. The window rule (two latest years) was chosen on the test years and has to be re-tested with each new year.
 2. **High: level bias.** The average price is under-estimated in 2025 (-6%) and in 2026 (-14% to -17%). Fair prices of baseload agreements inherit this bias.
 3. **High: structural assumption.** The path of flexibility cannot be validated on history; between the slow and fast cases the solar pay-as-produced price changes by a factor of nine (5 to 45 EUR/MWh).
 4. **Medium: start of the fuel path.** The first version started gas at the end-2025 price, far below the price at the valuation date; corrected. The long-run level of 35 EUR/MWh is a judgement, covered by the cases 25 and 55.
