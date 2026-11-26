@@ -1,0 +1,29 @@
+scenario,contract,fair_term,value,owner_mean,owner_std,owner_cvar95,owner_worst_year_cvar95,offtaker_mean,offtaker_cvar95
+central,merchant,none,0,63.103,9.4326,45.852,36.2,0,0
+central,tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",63.103,63.103,7.1054e-15,63.103,61.034,-2.4514e-15,-17.252
+central,floor,premium for a floor at 80% of expected revenue,0.56981,63.103,8.5992,50.854,48.689,-5.6843e-16,-5.0792
+central,revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,50.476,63.103,4.7039,54.597,50.822,-7.6383e-16,-8.7453
+fixed assumptions,merchant,none,0,62.002,3.0134,58.206,53.445,0,0
+fixed assumptions,tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",62.002,62.002,2.1316e-14,62.002,60.51,7.061e-15,-3.7963
+fixed assumptions,floor,premium for a floor at 80% of expected revenue,0,62.002,3.0134,58.206,53.445,0,0
+fixed assumptions,revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,49.602,62.002,1.5067,60.104,57.189,6.8523e-15,-1.8981
+low flexibility,merchant,none,0,76.032,2.7509,72.591,65.583,0,0
+low flexibility,tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",76.032,76.032,1.4211e-14,76.032,70.524,-1.4322e-14,-3.4407
+low flexibility,floor,premium for a floor at 80% of expected revenue,0,76.032,2.7509,72.591,65.583,0,0
+low flexibility,revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,60.825,76.032,1.3755,74.311,68.13,-1.2903e-14,-1.7203
+high flexibility,merchant,none,0,45.7,3.1574,41.714,33.174,0,0
+high flexibility,tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",45.7,45.7,1.4211e-14,45.7,40.62,-3.0465e-15,-3.9856
+high flexibility,floor,premium for a floor at 80% of expected revenue,0,45.7,3.1574,41.714,33.174,0,0
+high flexibility,revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,36.56,45.7,1.5787,43.707,36.901,-3.1375e-15,-1.9928
+low long-run gas,merchant,none,0,60.325,2.4996,57.318,52.956,0,0
+low long-run gas,tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",60.325,60.325,1.4211e-14,60.325,58.983,-9.1172e-15,-3.0076
+low long-run gas,floor,premium for a floor at 80% of expected revenue,0,60.325,2.4996,57.318,52.956,0,0
+low long-run gas,revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,48.26,60.325,1.2498,58.821,55.998,-7.192e-15,-1.5038
+high long-run gas,merchant,none,0,65.58,4.1941,60.005,54.341,0,0
+high long-run gas,tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",65.58,65.58,1.4211e-14,65.58,63.772,-9.69e-15,-5.5748
+high long-run gas,floor,premium for a floor at 80% of expected revenue,0,65.58,4.1941,60.005,54.341,0,0
+high long-run gas,revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,52.464,65.58,2.0971,62.792,59.592,-8.4066e-15,-2.7874
+"central, Gaussian residual",merchant,none,0,62.326,9.228,45.053,34.975,0,0
+"central, Gaussian residual",tolling,"fixed fee, thousand EUR per MW and year (mean of the years)",62.326,62.326,7.1054e-15,62.326,60.319,-6.0396e-15,-17.273
+"central, Gaussian residual",floor,premium for a floor at 80% of expected revenue,0.57767,62.326,8.3689,50.146,48.068,5.3291e-17,-5.1567
+"central, Gaussian residual",revenue share,guaranteed payment with 50% of the revenue above 60% of expectation,49.852,62.326,4.5966,53.852,50.261,-5.6843e-15,-8.799

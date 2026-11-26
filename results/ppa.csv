@@ -1,0 +1,9 @@
+technology,contract,fair_strike_eur_mwh,expected_baseload,capture_rate,pv_mean_eur_per_mw,pv_std_eur_per_mw,pv_p05_eur_per_mw,pv_cvar95_eur_per_mw,pv_p95_eur_per_mw,generation_lost_share
+solar,pay-as-produced,24.872,70.059,0.35501,2.2119e-11,1.0499e+05,-1.4377e+05,-1.788e+05,2.0098e+05,
+solar,baseload,70.059,70.059,0.35501,-5.4133e-11,1.1001e+05,-1.3483e+05,-1.6368e+05,2.0201e+05,
+solar,"pay-as-produced, nothing at negative prices",55.611,70.059,0.35501,,,,,,0.36011
+solar,"collar, floor 19.9",30.743,70.059,0.35501,-7.3945e-07,97383,-1.3323e+05,-1.6706e+05,1.8556e+05,
+onshore,pay-as-produced,52.111,70.059,0.74382,2.4447e-11,2.5804e+05,-3.2027e+05,-4.0403e+05,4.7404e+05,
+onshore,baseload,70.059,70.059,0.74382,-1.3591e-10,2.7559e+05,-3.3777e+05,-4.1005e+05,5.0607e+05,
+onshore,"pay-as-produced, nothing at negative prices",69.631,70.059,0.74382,,,,,,0.18529
+onshore,"collar, floor 41.7",63.852,70.059,0.74382,3.9803e-07,2.2281e+05,-2.8241e+05,-3.5317e+05,4.1355e+05,

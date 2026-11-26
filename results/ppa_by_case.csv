@@ -1,0 +1,13 @@
+scenario,technology,pay_as_produced,baseload,nothing_at_negative_prices,generation_lost_share
+central,solar,24.872,70.059,55.611,0.36011
+central,onshore,52.111,70.059,69.631,0.18529
+fixed assumptions,solar,23.826,69.059,55.035,0.37267
+fixed assumptions,onshore,51.449,69.059,68.719,0.18745
+low flexibility,solar,5.0786,58.65,58.729,0.5546
+low flexibility,onshore,36.387,58.65,71.69,0.34136
+high flexibility,solar,44.993,78.193,55.231,0.13263
+high flexibility,onshore,64.587,78.193,69.836,0.056992
+low long-run gas,solar,12.287,56.211,48.018,0.45085
+low long-run gas,onshore,39.548,56.211,59.671,0.238
+high long-run gas,solar,46.687,94.51,70.687,0.24994
+high long-run gas,onshore,75.007,94.51,88.025,0.11886

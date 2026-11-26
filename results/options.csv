@@ -1,0 +1,21 @@
+model,month,option,forward,strike,scenario_value,standard_error,closed_form,delta_price,benchmark,delta_gas
+regime switching,January 2027,"Asian call, strike 80% of forward",130.93,104.75,29.004,2.073,29.035,0.76833,Black-76,
+regime switching,January 2027,"Asian call, strike 100% of forward",130.93,130.93,12.878,1.5374,12.826,0.46276,Black-76,
+regime switching,January 2027,"Asian call, strike 120% of forward",130.93,157.12,4.823,0.95115,4.6862,0.19271,Black-76,
+regime switching,January 2027,spark spread on monthly averages,-9.0955,0,7.3656,1.0695,7.23,0.34795,Kirk,
+regime switching,January 2027,strip of hourly spark spread options (per MWh),-9.0955,0,26.473,1.1113,7.23,0.38583,Kirk on monthly averages,-0.68489
+regime switching,July 2027,"Asian call, strike 80% of forward",68.754,55.003,14.983,1.0285,15.035,0.80932,Black-76,
+regime switching,July 2027,"Asian call, strike 100% of forward",68.754,68.754,6.3418,0.75463,6.3704,0.45615,Black-76,
+regime switching,July 2027,"Asian call, strike 120% of forward",68.754,82.505,2.0855,0.46144,2.1618,0.17385,Black-76,
+regime switching,July 2027,spark spread on monthly averages,-38.441,0,0,0,0.00013273,0,Kirk,
+regime switching,July 2027,strip of hourly spark spread options (per MWh),-38.441,0,6.4481,0.12837,0.00013273,0.26405,Kirk on monthly averages,-0.45621
+gaussian,January 2027,"Asian call, strike 80% of forward",126.98,101.58,27.624,1.812,27.477,0.81791,Black-76,
+gaussian,January 2027,"Asian call, strike 100% of forward",126.98,126.98,11.192,1.3196,11.24,0.45163,Black-76,
+gaussian,January 2027,"Asian call, strike 120% of forward",126.98,152.37,3.5992,0.77388,3.5755,0.15153,Black-76,
+gaussian,January 2027,spark spread on monthly averages,-13.051,0,4.7476,0.78356,4.5974,0.27892,Kirk,
+gaussian,January 2027,strip of hourly spark spread options (per MWh),-13.051,0,22.404,0.82155,4.5974,0.40665,Kirk on monthly averages,-0.72302
+gaussian,July 2027,"Asian call, strike 80% of forward",69.976,55.981,15.258,1.0198,15.232,0.80438,Black-76,
+gaussian,July 2027,"Asian call, strike 100% of forward",69.976,69.976,6.5371,0.72269,6.3577,0.46156,Black-76,
+gaussian,July 2027,"Asian call, strike 120% of forward",69.976,83.971,1.9299,0.4114,2.0993,0.20428,Black-76,
+gaussian,July 2027,spark spread on monthly averages,-37.219,0,0,0,0.00019314,0,Kirk,
+gaussian,July 2027,strip of hourly spark spread options (per MWh),-37.219,0,7.741,0.12317,0.00019314,0.28636,Kirk on monthly averages,-0.50027

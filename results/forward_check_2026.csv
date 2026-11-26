@@ -1,0 +1,4 @@
+case,baseload,negative_share,solar_capture,wind_capture,daily_spread_top_bottom_2h
+observed,114,0.063322,0.54157,0.87184,151.56
+"model, observed residual load and fuels",97.671,0.075152,0.4901,0.88555,150.42
+"forward chain (weather years, central assumptions)",94.691,0.067892,0.536,0.82388,138.93

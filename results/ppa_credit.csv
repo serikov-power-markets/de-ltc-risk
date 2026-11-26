@@ -1,0 +1,7 @@
+technology,seller_rating,annual_default_probability,cva_eur_per_mw,cva_eur_per_mwh,peak_expected_exposure_eur_per_mw
+solar,BBB,0.0025,167.61,0.032016,16893
+solar,BB,0.01,654.29,0.12498,16893
+solar,B,0.035,2112.9,0.4036,16893
+onshore,BBB,0.0025,396.53,0.030233,40523
+onshore,BB,0.01,1547.8,0.11801,40523
+onshore,B,0.035,4996.6,0.38096,40523

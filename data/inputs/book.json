@@ -1,0 +1,5 @@
+[
+  {"name": "Solar PPA bought", "kind": "ppa", "technology": "solar", "mw": 100, "price": 35.0, "side": "buy", "first_year": 2027, "years": 10},
+  {"name": "Wind PPA bought", "kind": "ppa", "technology": "onshore", "mw": 50, "price": 45.0, "side": "buy", "first_year": 2027, "years": 10},
+  {"name": "Battery tolled in", "kind": "battery_toll", "mw": 50, "price": 45.0, "side": "buy", "first_year": 2027, "years": 5}
+]
